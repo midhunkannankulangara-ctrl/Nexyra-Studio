@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexyra Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', sans-serif; margin:0; padding:0; line-height:1.6; color:#333; }
+        a { text-decoration:none; }
+        header { background:#1E3A8A; color:#fff; text-align:center; padding:100px 20px; position:relative; }
+        header h1 { font-size:3em; margin:0; }
+        header p { font-size:1.2em; margin-top:10px; }
+        .cta-btn { background:#00B894; color:#fff; padding:15px 30px; border-radius:50px; font-weight:600; display:inline-block; margin-top:20px; transition:0.3s; }
+        .cta-btn:hover { background:#009874; }
+        section { padding:80px 20px; max-width:1200px; margin:auto; }
+        h2 { color:#1E3A8A; text-align:center; margin-bottom:50px; }
+        .services, .how, .pricing, .testimonials { display:flex; flex-wrap:wrap; gap:30px; justify-content:center; }
+        .card { background:#f4f4f4; padding:30px; border-radius:15px; flex:1 1 calc(30% - 60px); min-width:280px; text-align:center; transition:transform 0.3s, box-shadow 0.3s; }
+        .card:hover { transform:translateY(-10px); box-shadow:0 10px 20px rgba(0,0,0,0.2); }
+        .card i { font-size:40px; color:#1E3A8A; margin-bottom:15px; }
+        .pricing .card { background:#fff; border:2px solid #1E3A8A; }
+        .pricing .card:hover { border-color:#00B894; }
+        form { max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+        form input, form textarea { padding:15px; border-radius:10px; border:1px solid #ccc; font-size:1em; }
+        form button { background:#00B894; color:#fff; padding:15px; border-radius:50px; font-weight:600; border:none; cursor:pointer; transition:0.3s; }
+        form button:hover { background:#009874; }
+        footer { background:#111; color:#fff; text-align:center; padding:30px; }
+        footer a { color:#00B894; margin:0 10px; }
+        @media(max-width:900px){ .services, .how, .pricing, .testimonials{ flex-direction:column; align-items:center; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Nexyra Studio</h1>
+    <p>Making Digital Simple</p>
+    <a href="#contact" class="cta-btn">Get Started Today</a>
+</header>
+
+<section id="about">
+    <h2>Who We Are</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">Nexyra Studio helps small businesses and individuals simplify their digital systems, manage their online presence, and track accounting—all remotely. Our mission is to make technology easy, stress-free, and reliable.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card"><i class="fas fa-laptop"></i><h3>Remote Business System Setup</h3><p>Organize files, setup cloud & email.</p></div>
+        <div class="card"><i class="fas fa-paint-brush"></i><h3>Canva + AI Content Creation</h3><p>Social posts, banners, templates.</p></div>
+        <div class="card"><i class="fas fa-user-check"></i><h3>LinkedIn & Resume Optimizer</h3><p>Canva-based profile & resume makeover.</p></div>
+        <div class="card"><i class="fas fa-box-open"></i><h3>Digital Product Creator</h3><p>Templates, SOPs, trackers for passive income.</p></div>
+        <div class="card"><i class="fas fa-id-card"></i><h3>Visiting Cards & Posters</h3><p>Social media posts, status designs.</p></div>
+        <div class="card"><i class="fas fa-map-marker-alt"></i><h3>Local Business Online Growth</h3><p>Google Business, Maps, Social Media setup.</p></div>
+        <div class="card"><i class="fas fa-file-invoice-dollar"></i><h3>Snap & Track Accounting</h3><p>Send photos of sales/purchases → get PDF report.</p></div>
+        <div class="card"><i class="fas fa-comment-dots"></i><h3>WhatsApp Business Setup</h3><p>Auto replies, catalog & automation.</p></div>
+        <div class="card"><i class="fas fa-calculator"></i><h3>Accounting Software Setup</h3><p>Tally, Zoho Books, Excel-based accounting.</p></div>
+    </div>
+</section>
+
+<section id="how">
+    <h2>How It Works</h2>
+    <div class="how">
+        <div class="card"><i class="fas fa-camera"></i><h3>Step 1</h3><p>Send Your Photos or Files</p></div>
+        <div class="card"><i class="fas fa-cogs"></i><h3>Step 2</h3><p>We Organize & Process</p></div>
+        <div class="card"><i class="fas fa-file-pdf"></i><h3>Step 3</h3><p>Receive PDF Report / Clean Setup / Creative Output</p></div>
+        <div class="card"><i class="fas fa-sync-alt"></i><h3>Step 4</h3><p>Monthly Support & Updates</p></div>
+    </div>
+</section>
+
+<section id="pricing">
+    <h2>Affordable Packages</h2>
+    <div class="pricing">
+        <div class="card"><h3>Basic</h3><p>$50/month - Snap & Track Accounting + minor support</p></div>
+        <div class="card"><h3>Growth</h3><p>$100/month - All core services + social media templates</p></div>
+        <div class="card"><h3>Pro</h3><p>$200/month - Full support, Canva design, digital setup & monthly report</p></div>
+    </div>
+</section>
+
+<section id="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonials">
+        <div class="card"><p>"Nexyra Studio made my small shop online and my accounting simple. I love sending photos and getting my PDF daily!" – Local Shop Owner</p></div>
+        <div class="card"><p>"Stress-free setup for my online business. Highly recommend!" – Freelancer</p></div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Get Started Today</h2>
+    <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="WhatsApp Number" required>
+        <input type="text" placeholder="Business Name" required>
+        <textarea placeholder="Service Interested In" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Nexyra Studio | <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+    <p>Follow us on social media: <i class="fab fa-facebook"></i> <i class="fab fa-instagram"></i> <i class="fab fa-linkedin"></i></p>
+</footer>
+
+</body>
+</html>
